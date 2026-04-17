@@ -19,6 +19,18 @@
             </intent-filter>
         </activity>
 
+        <receiver
+            android:name=".ClockWidget"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="com.example.clockapp.CLOCK_WIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/clock_widget_info" />
+        </receiver>
+
     </application>
 
 </manifest>
